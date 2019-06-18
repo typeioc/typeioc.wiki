@@ -1,3 +1,3 @@
 Test
 
-[Home](Home)
+[Home](./Home)
