@@ -3,7 +3,7 @@
 The idea of dependency injection is not new and TypeIOC is not trying to reinvent the wheel. But it was rather written as an attempt to create something simple and expressive, think fancy hash table.
 
 ### Contents
-* [Getting started](getting-started.md)
+* [Getting started](Getting started)
 * [Registration](./registration/index.md)
     * [Factory registration](./registration/factory.md)
     * [Type registration](./registration/type.md)
