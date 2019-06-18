@@ -1,5 +1,5 @@
-* [Intro](intro.md)
-* [Getting started](getting-started.md)
+* [Home](Home)
+* [Getting started](Getting-started)
 * [Registration](./registration/index.md)
     * [Factory registration](./registration/factory.md)
     * [Type registration](./registration/type.md)
