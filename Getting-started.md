@@ -110,7 +110,7 @@ const container = builder.build();
 const instance = container.resolve<SimpleClass>(SimpleClass);
 ```
 
-[Run example](https://stackblitz.com/edit/examples-ts?embed=1&file=src/getting-started/index.ts)
+[Run example](https://stackblitz.com/edit/examples-ts?embed=1&file=src/getting-started/index.ts){:target="_blank"}
 
 </details>
 
