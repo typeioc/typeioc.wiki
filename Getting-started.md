@@ -155,3 +155,4 @@ const instance = container.resolve(SimpleClass);
 
 </details>
 
+[Next](./Registration)
