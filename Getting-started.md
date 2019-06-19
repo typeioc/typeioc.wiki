@@ -54,10 +54,10 @@ class NotSoSimpleClass {
 
 Here we made our dependency explicit. But there is a price to pay. Somebody has to instantiate NotSoSimpleClass.
 
-> Hollywood Principle
+Hollywood Principle
 > Don’t Call Us, We’ll Call You!
 
-Hollywood Principle helps reducing couping in software. It provides a mechanism for keeping classes/components loosely coupled by removing unnecessary references. Dependency Injecting is one example of Hollywood Principle implementation. It provides a mechanism for automatic dependency "substitution" for requested component. This way, for our example, SimpleClass is created with all the dependencies resolved.
+Hollywood Principle helps reducing coupling in software. It provides a mechanism for keeping classes/components loosely coupled by removing unnecessary references. Dependency Injecting is one example of Hollywood Principle implementation. It provides a mechanism for automatic dependency "substitution" for requested component. This way, for our example, SimpleClass is created with all the dependencies resolved.
 
 ## So what is TypeIOC used for
 
@@ -72,8 +72,6 @@ Hollywood Principle helps reducing couping in software. It provides a mechanism 
 * Define dependencies between objects by registering all the required services as components/dependencies
 * Create container instance
 * Resolve services when needed
-
-<br/>
 
 Let's register all the components with their dependencies and resolve them:
 
