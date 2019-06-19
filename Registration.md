@@ -23,4 +23,4 @@ builder.register('service').as(...);
 
 [register method](https://typeioc.github.io/typeioc/typeioc.icontainerbuilder.register.html)
 
-[Next](./Factory-registration)
+### [Next](./Factory-registration)
