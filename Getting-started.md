@@ -1,3 +1,14 @@
+For TypeScript add support for experimental decorators:
+
+```json
+{
+  "compilerOptions": {
+    "experimentalDecorators" : true,
+    "emitDecoratorMetadata" : true
+  }
+}
+```
+
 Import TypeIOC instance first:
 
 ```typescript
@@ -6,18 +17,6 @@ import * as typeioc from 'typeioc';
 // or
 
 const typeioc = require('typeioc');
-```
-
-For TypeScript add support for experimental decorators:
-
-```json
-{
-  "compilerOptions": {
-    "experimentalDecorators" : true,
-    "emitDecoratorMetadata" : true
-    ...
-  }
-}
 ```
 
 Before we get into detailed explanation, let's take a look at quick example:
@@ -34,7 +33,7 @@ class SimpleClass {
 
 There are a couple of problems with the code above.
 
-SimpleClass knows "too much" about details of NotSoSimpleClass. For example, in future NotSoSimpleClass might take dependencies on its own to complicate things even more. Initialization of _notSoSimple property might be moved to any arbitrary method of SimpleClass making dependency less visible. Unit testing SimpleClass requires substitution of _notSoSimple with some sort of mock, yet setting up different value for the private property. Effectively, this way unit test knows about SimpleClass internal details.
+SimpleClass knows "too much" about the details of NotSoSimpleClass. For example, in future NotSoSimpleClass might take dependencies on its own and complicate things even more. Initialization of _notSoSimple property might be moved to any arbitrary method of SimpleClass making dependency less visible. Unit testing SimpleClass requires substitution of _notSoSimple with some sort of mock, yet setting up different value for the private property. 
 
 Let's rewrite SimpleClass slightly:
 
@@ -107,7 +106,7 @@ builder.register(SimpleClass)
 const container = builder.build();
 const instance = container.resolve<SimpleClass>(SimpleClass);
 ```
-[Run example](https://stackblitz.com/edit/examples-ts?embed=1&file=src/getting-started/index.ts)
+<a href="https://stackblitz.com/edit/examples-ts?embed=1&file=src/getting-started/index.ts" " target"="_blank" >Run example</a>
 
 </details>
 
