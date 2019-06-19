@@ -1,6 +1,6 @@
 Factory registration is the most generic type of registration. It accepts a lambda expression to register a service. Lambda expression serves as a factory method when service registration is resolved. To register a lambda expression, we have to use method **as** exposed by a builder instance. It takes a lambda as a parameter that has to return an instance of a service.
 
-[as method](https://typeioc.github.io/typeioc/typeioc.iregistration.as.html)
+[Synopsis](https://typeioc.github.io/typeioc/typeioc.iregistration.as.html)
 
 #### TypeScript
 
@@ -113,7 +113,7 @@ builder.register(CClassBase)
     .as((c, p1, p2, p3) => new CClass(p1, p2, p3));
 
 ```
-<details>
+</details>
 
 ### [Next](./Type-registration)
 
