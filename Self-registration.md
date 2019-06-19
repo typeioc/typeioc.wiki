@@ -1,4 +1,4 @@
-Self registration is very similar to type registration, hence shares same benefits and limitations. For self registration we are registering a type as a type itself to participate in resolution process. To register a type, we have to use method `asSelf` of registration interface.
+Self registration is very similar to type registration, hence shares same benefits and limitations. For self registration we are registering a type as the type itself to participate in resolution process. To register a type, we have to use method `asSelf` of registration interface.
 
 [Synopsis](https://typeioc.github.io/typeioc/typeioc.iregistration.asself.html)
 
