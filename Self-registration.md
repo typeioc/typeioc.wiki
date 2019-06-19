@@ -65,4 +65,4 @@ builder.register(B).asSelf(A);
 
 </details>
 
-### [Next](./Registration-metadata)
+### [Next](./Value-registration)
