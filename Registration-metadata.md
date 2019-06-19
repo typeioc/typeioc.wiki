@@ -115,3 +115,5 @@ builder.register('ServiceA')
 ```
 
 </details>
+
+### [Next](./Life-cycle)
