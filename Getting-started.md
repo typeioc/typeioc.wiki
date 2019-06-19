@@ -109,7 +109,7 @@ builder.register(SimpleClass)
 const container = builder.build();
 const instance = container.resolve<SimpleClass>(SimpleClass);
 ```
-<a href="https://stackblitz.com/edit/examples-ts?embed=1&file=src/getting-started/index.ts" target="_blank">Run example</a>
+[Run example](https://stackblitz.com/edit/examples-ts?embed=1&file=src/getting-started/index.ts)
 
 </details>
 
