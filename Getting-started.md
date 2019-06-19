@@ -1,4 +1,4 @@
-[Home](./Home)
+### [Home](./Home)
 
 Import TypeIOC instance first:
 
@@ -155,4 +155,4 @@ const instance = container.resolve(SimpleClass);
 
 </details>
 
-[Next](./Registration)
+### [Next](./Registration)
