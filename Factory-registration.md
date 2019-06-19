@@ -60,6 +60,7 @@ builder.register(CClassBase)
 #### JavaScript
 
 <details>
+
 ```javascript
 import * as typeioc from 'typeioc';
 
@@ -113,6 +114,7 @@ builder.register(CClassBase)
     .as((c, p1, p2, p3) => new CClass(p1, p2, p3));
 
 ```
+
 </details>
 
 ### [Next](./Type-registration)
