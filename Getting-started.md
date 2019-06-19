@@ -110,7 +110,8 @@ const container = builder.build();
 const instance = container.resolve<SimpleClass>(SimpleClass);
 ```
 
-<iframe src="https://stackblitz.com/edit/examples-ts?embed=1&file=src/getting-started/index.ts&hideExplorer=1" />
+[Run example](https://stackblitz.com/edit/examples-ts?embed=1&file=src/getting-started/index.ts&hideExplorer=1)
+
 </details>
 
 #### JavaScript
