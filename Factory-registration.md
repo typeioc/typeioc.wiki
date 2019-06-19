@@ -56,7 +56,7 @@ builder.register(CClassBase)
     .as((c, p1, p2, p3) => new CClass(p1, p2, p3));
 ```
 
-[Run example](https://stackblitz.com/edit/examples-ts?ctl=1&embed=1&file=src/factory-registration/index.ts)
+[Run example](https://stackblitz.com/edit/examples-ts?file=src/factory-registration/index.ts)
 
 </details>
 
@@ -117,6 +117,8 @@ builder.register(CClassBase)
     .as((c, p1, p2, p3) => new CClass(p1, p2, p3));
 
 ```
+
+[Run example](https://stackblitz.com/edit/examples-js?file=src/factory-registration/index.js)
 
 </details>
 
