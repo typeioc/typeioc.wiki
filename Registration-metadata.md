@@ -46,6 +46,75 @@ Ownership defines component disposal behavior if any provided
 
 All the methods for the metadata specification are optional and implemented using cascading fluent interface. Cascading priorities: *`initializeBy` -> `dispose` -> `named` -> (`transient` | `singleton` | `instancePerContainer`)*
 
+#### TypeScript
 
+<details>
 
+```typescript
+import * as typeioc from 'typeioc';
 
+let state = '';
+
+interface ICreate {
+  init: () => void;
+  cleanup: () => void;
+}
+
+const create = (): ICreate => ({
+    init() {
+        state+= ' initialized';
+    },
+
+    cleanup() {
+        state+= ' disposed';
+    }
+});
+
+const builder = typeioc.createBuilder();
+builder.register<ICreate>('ServiceA')
+    .as(() => create())
+    .initializeBy((c, item) => {
+      item.init();
+      return item;
+     })
+    .dispose((item) => item.cleanup())
+    .named('A')
+    .transient()
+    .ownedInternally();
+```
+
+</details>
+
+#### JavaScript
+
+<details>
+
+```javascript
+import * as typeioc from 'typeioc';
+
+let state = '';
+
+const create = () => ({
+    init() {
+        state+= ' initialized';
+    },
+
+    cleanup() {
+        state+= ' disposed';
+    }
+});
+
+const builder = typeioc.createBuilder();
+builder.register('ServiceA')
+    .as(() => create())
+    .initializeBy((c, item) => {
+      item.init();
+      return item;
+     })
+    .dispose((item) => item.cleanup())
+    .named('A')
+    .transient()
+    .ownedInternally();
+```
+
+</details>
