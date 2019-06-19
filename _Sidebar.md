@@ -5,7 +5,7 @@
     * [Type registration](Type-registration)
     * [Self registration](Self-registration)
     * [Value registration](Value-registration)
-    * [Registration metadata](Metadata-registration)
+    * [Registration metadata](Registration-metadata)
 * [Component life cycle](Life-cycle)
     * [Transient instance](Transient-life-cycle)
     * [Singleton instance](Singleton-life-cycle)
