@@ -44,6 +44,8 @@ builder.register('B').asType(B);
 builder.register(C).asType(C, ABase, 'B');
 ```
 
+[Run example](https://stackblitz.com/edit/examples-ts?embed=1&file=src/type-registration/index.ts)
+
 </details>
 
 #### JavaScript
@@ -86,6 +88,8 @@ builder.register(ABase).asType(A);
 builder.register('B').asType(B);
 builder.register(C).asType(C, ABase, 'B');
 ```
+
+[Run example](https://stackblitz.com/edit/examples-js?embed=1&file=src/type-registration/index.js)
 
 </details>
 
