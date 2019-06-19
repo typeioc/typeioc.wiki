@@ -10,7 +10,7 @@ Depending on a type of registration chosen, there are certain constraints applie
 * [Initialization](./Registration-metadata#initialization)
 * [Lazy instantiation](./Registration-metadata#lazy-instantiation)
 * [Naming](./Registration-metadata#naming)
-* [Life cycle](./Life-cycle)
+* [Life cycle](./Registration-metadata#re-usability--life-cycle)
 * [Ownership](./Registration-metadata#ownership)
 
 Before we can register a service, we have to create an instance of ContainerBuilder object. It exposes method `register` for all forms of registration.
