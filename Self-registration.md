@@ -29,6 +29,8 @@ builder.register(A).asSelf();
 builder.register(B).asSelf(A);
 ```
 
+[Run example](https://stackblitz.com/edit/examples-ts?embed=1&file=src/self-registration/index.ts)
+
 </details>
 
 #### JavaScript
@@ -59,6 +61,8 @@ builder.register(A).asSelf();
 builder.register(B).asSelf(A);
 ```
 
+[Run example](https://stackblitz.com/edit/examples-js?embed=1&file=src/self-registration/index.js)
+
 </details>
 
-
+### [Next](./Registration-metadata)
