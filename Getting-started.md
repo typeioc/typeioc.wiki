@@ -110,7 +110,7 @@ const container = builder.build();
 const instance = container.resolve<SimpleClass>(SimpleClass);
 ```
 
-[Run example](https://stackblitz.com/edit/examples-ts?embed=1&file=src/getting-started/index.ts&hideExplorer=1)
+[Run example](https://stackblitz.com/edit/examples-ts?embed=1&file=src/getting-started/index.ts)
 
 </details>
 
@@ -151,6 +151,8 @@ builder.register(SimpleClass)
 const container = builder.build();
 const instance = container.resolve(SimpleClass);
 ```
+
+[Run example](https://stackblitz.com/edit/examples-js?embed=1&file=src/getting-started/index.js)
 
 </details>
 
