@@ -54,10 +54,8 @@ class NotSoSimpleClass {
 
 Here we made our dependency explicit. But there is a price to pay. Somebody has to instantiate NotSoSimpleClass.
 
-<br/>
-> Hollywood Principle<br/>
+> Hollywood Principle
 > Don’t Call Us, We’ll Call You!
-
 
 Hollywood Principle helps reducing couping in software. It provides a mechanism for keeping classes/components loosely coupled by removing unnecessary references. Dependency Injecting is one example of Hollywood Principle implementation. It provides a mechanism for automatic dependency "substitution" for requested component. This way, for our example, SimpleClass is created with all the dependencies resolved.
 
