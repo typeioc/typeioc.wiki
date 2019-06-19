@@ -20,13 +20,13 @@ Registration might have a name associated with it. In this case, a service can b
 
 ## Re-usability / life cycle
 
-Re-usability defines component resolution behavior
+Re-usability defines component resolution behavior [More info](./Life-cycle)
 
 ### Transient life cycle
 
 [Synopsis](https://typeioc.github.io/typeioc/typeioc.iregisterwithas.transient.html)
 
-### Singleton life cylce
+### Singleton life cycle
 
 [Synopsis](https://typeioc.github.io/typeioc/typeioc.iregisterwithas.singleton.html)
 
@@ -34,15 +34,12 @@ Re-usability defines component resolution behavior
 
 [Synopsis](https://typeioc.github.io/typeioc/typeioc.iregisterwithas.instancepercontainer.html)
 
-[More info](./Life-cycle)
+## Ownership
 
- ## Ownership
-
-Ownership defines component disposal behavior if any provided
+Ownership defines component disposal behavior if any provided [More info](./Life-cycle)
 
 [Synopsis](https://typeioc.github.io/typeioc/typeioc.iregisterwithas.dispose.html)
 
-[More info](./Life-cycle)
 
 All the methods for the metadata specification are optional and implemented using cascading fluent interface. Cascading priorities: *`initializeBy` -> `dispose` -> `named` -> (`transient` | `singleton` | `instancePerContainer`)*
 
