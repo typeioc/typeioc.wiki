@@ -13,7 +13,7 @@ Depending on a type of registration chosen, there are certain constraints applie
 * [Life cycle](./Life-cycle)
 * [Ownership](./Registration-metadata#ownership)
 
-Before we can register a service, we have to create an instance of ContainerBuilder object. It exposes method **register** for all forms of registration.
+Before we can register a service, we have to create an instance of ContainerBuilder object. It exposes method `register` for all forms of registration.
 
 ```typescript
 const builder = typeioc.createBuilder();
