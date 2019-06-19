@@ -1,5 +1,3 @@
-### [Home](./Home)
-
 Import TypeIOC instance first:
 
 ```typescript
