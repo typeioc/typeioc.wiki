@@ -44,7 +44,7 @@ Ownership defines component disposal behavior if any provided
 
 [More info](./Life-cycle)
 
-All the methods for the metadata specification are optional and implemented using cascading fluent interface. Cascading priorities: *initializeBy -> dispose -> named -> (transient | singleton | instancePerContainer)*
+All the methods for the metadata specification are optional and implemented using cascading fluent interface. Cascading priorities: *`initializeBy` -> `dispose` -> `named` -> (`transient` | `singleton` | `instancePerContainer`)*
 
 
 
