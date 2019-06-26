@@ -83,3 +83,5 @@ builder.register(A)
 [Run example](https://stackblitz.com/edit/examples-js?embed=1&file=src/transient-scope/index.js)
 
 </details>
+
+### [Next](./Singleton-life-cycle)
