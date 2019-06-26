@@ -12,7 +12,7 @@ Interceptor add-on is used to intercept calls to methods/getters/setters/fields 
 
 * Multiple substitution chains
 
-[IINterceptor](https://typeioc.github.io/typeioc/typeioc.iinterceptor.html)
+[IInterceptor](https://typeioc.github.io/typeioc/typeioc.iinterceptor.html)
 
 ### TypeScript
 
