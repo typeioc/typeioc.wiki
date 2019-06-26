@@ -119,4 +119,4 @@ const b3 = container.resolveWithDependencies('B2', [{
 
 </details>
 
-### [Next](/)
+### [Next](./Cached-resolution)
