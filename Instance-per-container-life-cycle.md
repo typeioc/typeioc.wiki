@@ -87,3 +87,5 @@ builder.register(A)
 [Run example](https://stackblitz.com/edit/examples-js?embed=1&file=src/instance-per-container-scope/index.js)
 
 </details>
+
+### [Next](./Resolution)
