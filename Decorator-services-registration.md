@@ -46,4 +46,4 @@ class Test extends TestBase {
 
 </details>
 
-### [Next](./Decorators-dependencies-resolution)
+### [Next](./Decorator-dependencies-resolution)
