@@ -85,4 +85,4 @@ builder.register(A)
 
 </details>
 
-### [Next]('./Instance-per-container-life-cycle')
+### [Next](./Instance-per-container-life-cycle)
