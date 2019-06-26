@@ -113,4 +113,4 @@ const c2 = container.cache.C;
 
 </details>
 
-### [Next](./)
+### [Next](./Circular-dependencies-resolution)
