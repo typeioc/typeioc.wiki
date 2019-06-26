@@ -18,5 +18,5 @@
 * [Decorators](Decorators)
     * [Services registration](Decorator-services-registration)
     * [Dependencies resolution](Decorator-dependencies-resolution)
-* [Interceptor](Interceptors)
+* [Interceptors](Interceptors)
     * [Substitution chains](Interceptors-substitution-chains)
