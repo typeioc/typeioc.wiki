@@ -11,4 +11,4 @@ import * as typeioc from 'typeioc';
 const decorator = typeioc.createDecorator();
 ```
 
-### [Next](./Decorators-services-registration)
+### [Next](./Decorator-services-registration)
