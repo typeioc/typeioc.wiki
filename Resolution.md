@@ -1,4 +1,4 @@
-Resolution is the process dual to registration. Once all the services were registered, we can start resolving them receiving constructed components. All the component dependencies are resolved as well. Every resolution starts with a container - the root life cycle scope. To create a container we use a method `build` from the`IContainerBuilder` instance. Services also could be resolved with [dynamic dependencies](./Dynamic-dependencies) and [cached](./Cached-resolution) options.
+Resolution is the process dual to registration. Once all the services were registered, we can start resolving them receiving constructed components. All the component dependencies are resolved as well. Every resolution starts with a container - the root life cycle scope. To create a container we use a method `build` from the`IContainerBuilder` instance. Services also could be resolved with [dynamic dependencies](./Dynamic-dependencies-resolution) and [cached](./Cached-resolution) options.
 
 [IContainerBuilder](https://typeioc.github.io/typeioc/typeioc.icontainerbuilder.html)
 
@@ -35,6 +35,8 @@ const b1 = container.resolveWith<{b: string}>('B')
 .exec();
 ```
 
+
+
 [Run example](https://stackblitz.com/edit/examples-ts?embed=1&file=src/resolution/index.ts)
 
 </details>
@@ -69,3 +71,5 @@ const b1 = container.resolveWith('B')
 [Run example](https://stackblitz.com/edit/examples-js?embed=1&file=src/resolution/index.js)
 
 </details>
+
+### [Next](./Dynamic-dependencies-resolution)
