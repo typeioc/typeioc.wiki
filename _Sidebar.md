@@ -19,4 +19,4 @@
     * [Services registration](Decorator-services-registration)
     * [Dependencies resolution](Decorator-dependencies-resolution)
 * [Interceptors](Interceptors)
-    * [Substitution chains](Interceptors-substitution-chains)
+    * [Substitution chains](Interceptor-substitution-chains)
