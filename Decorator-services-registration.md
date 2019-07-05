@@ -11,7 +11,7 @@ Service registration uses class level decorator to bind a real component to the 
 ```typescript
 import * as typeioc from 'typeioc';
 
-const decorator = typeioc.createDecorator();
+const decorator = typeioc.decorator();
 
 class TestBase {
     get name() { return null; }
