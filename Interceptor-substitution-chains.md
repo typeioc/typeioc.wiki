@@ -66,7 +66,7 @@ const math = interceptor.intercept(Math, [{
         type: callInfo.method,
         wrapper : (callInfo) => callInfo.next(callInfo.args[0] + callInfo.args[1])
     }, {
-        type: Interceptors.CallInfoType.Method,
+        type: callInfo.method,
         wrapper : (callInfo) => `${callInfo.result} 3`
     }, {
         method: 'pow',
