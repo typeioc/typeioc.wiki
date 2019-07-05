@@ -8,7 +8,7 @@ Just like regular style registration, decorators use cascading fluent API interf
 ```typescript
 import * as typeioc from 'typeioc';
 
-const decorator = typeioc.createDecorator();
+const decorator = typeioc.decorator();
 ```
 
 ### [Next](./Decorator-services-registration)
