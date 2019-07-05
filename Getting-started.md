@@ -93,7 +93,7 @@ class NotSoSimpleClass {
     }
 }
 
-const builder = typeioc.builder();
+const builder = typeioc.builder()
 builder.register(NotSoSimpleClass)
 .as(() => new NotSoSimpleClass());
 
