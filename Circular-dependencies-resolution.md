@@ -26,7 +26,7 @@ To prevent this situation from happening TypeIOC has a build-in mechanism of cir
 ```typescript
 import * as typeioc from 'typeioc';
 
-const builder = typeioc.createBuilder();
+const builder = typeioc.builder();
 
 class A {
     constructor(private b){}
@@ -60,7 +60,7 @@ builder.register(B)
 ```javascript
 import * as typeioc from 'typeioc';
 
-const builder = typeioc.createBuilder();
+const builder = typeioc.builder();
 
 class A {
     constructor(b){}

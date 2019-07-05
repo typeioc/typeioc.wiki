@@ -67,7 +67,7 @@ const create = (): ICreate => ({
     }
 });
 
-const builder = typeioc.createBuilder();
+const builder = typeioc.builder();
 builder.register<ICreate>('ServiceA')
     .as(() => create())
     .initializeBy((c, item) => {
@@ -76,8 +76,7 @@ builder.register<ICreate>('ServiceA')
      })
     .dispose((item) => item.cleanup())
     .named('A')
-    .transient()
-    .ownedInternally();
+    .transient();
 ```
 
 </details>
@@ -101,7 +100,7 @@ const create = () => ({
     }
 });
 
-const builder = typeioc.createBuilder();
+const builder = typeioc.builder();
 builder.register('ServiceA')
     .as(() => create())
     .initializeBy((c, item) => {
@@ -110,8 +109,7 @@ builder.register('ServiceA')
      })
     .dispose((item) => item.cleanup())
     .named('A')
-    .transient()
-    .ownedInternally();
+    .transient();
 ```
 
 </details>

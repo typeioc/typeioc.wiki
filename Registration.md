@@ -16,7 +16,7 @@ Depending on a type of registration chosen, there are certain constraints applie
 Before we can register a service, we have to create an instance of ContainerBuilder object. It exposes method `register` for all forms of registration.
 
 ```typescript
-const builder = typeioc.createBuilder();
+const builder = typeioc.builder();
 builder.register('service').as(...);
 ```
 [Container builder](https://typeioc.github.io/typeioc/typeioc.icontainerbuilder.html)

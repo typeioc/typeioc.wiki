@@ -25,7 +25,7 @@ class B {
     public get name() { return 'B'; }
 }
 
-const builder = typeioc.createBuilder();
+const builder = typeioc.builder();
 builder.register('A')
     .as(()=> new A());
 builder.register('B')
@@ -77,7 +77,7 @@ class B {
     get name() { return 'B'; }
 }
 
-const builder = typeioc.createBuilder();
+const builder = typeioc.builder();
 builder.register('A')
     .as(()=> new A());
 builder.register('B')

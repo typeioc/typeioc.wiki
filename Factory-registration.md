@@ -37,14 +37,14 @@ class CClass extends CClassBase {
         private p1: string,
         private p2: string,
         private p2: string){}
-        // these parameters will be pased as part of factory resolution
+        // these parameters will be passed as part of factory resolution
 
     public get name() {
         return `C ${this.p1} ${this.p2} ${this.p2}`;
     }
 }
 
-const builder = typeioc.createBuilder();
+const builder = typeioc.builder();
 builder.register('A Class')
     .as(() => new AClass());
 
@@ -98,14 +98,14 @@ class CClass extends CClassBase {
           this.p1 = p1;
           this.p2 = p2;
           this.p3 = p3;
-    } // these parameters will be pased as part of factory resolution
+    } // these parameters will be passed as part of factory resolution
 
     get name() {
         return `C ${this.p1} ${this.p2} ${this.p3}`;
     }
 }
 
-const builder = typeioc.createBuilder();
+const builder = typeioc.builder();
 builder.register('A Class')
     .as(() => new AClass());
 

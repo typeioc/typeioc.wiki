@@ -7,9 +7,9 @@ To configure lazy service we mark it as `lazy` during registration as part of fl
 <details>
 
 ```typescript
-import * as typeioc from 'typeioc';
+import { builder as createBuilder,  IContainer} from 'typeioc';
 
-const builder = typeioc.createBuilder();
+const builder = createBuilder();
 
 interface IFib {
     value: number;
@@ -17,7 +17,7 @@ interface IFib {
 }
 
 builder.register('F')
-.as((c: Typeioc.IContainer, h, n) => {
+.as((c: IContainer, h, n) => {
     const a = c.resolve<() => IFib>('F', n, h + n);
 
     return {
@@ -29,8 +29,8 @@ builder.register('F')
 })
 .lazy();
 
-const continer = builder.build();
-const lazy = continer.resolve<() => IFib>('F', 0, 1)();
+const container = builder.build();
+const lazy = container.resolve<() => IFib>('F', 0, 1)();
 
 const data = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9].reduce((acc) => {
     acc.result.push(acc.lazy.value);
@@ -49,9 +49,9 @@ const data = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9].reduce((acc) => {
 <details>
 
 ```javascript
-import * as typeioc from 'typeioc';
+ import { builder as createBuilder} from 'typeioc';
 
-const builder = typeioc.createBuilder();
+const builder = createBuilder();
 
 builder.register('F')
 .as((c, h, n) => {
@@ -66,8 +66,8 @@ builder.register('F')
 })
 .lazy();
 
-const continer = builder.build();
-const lazy = continer.resolve('F', 0, 1)();
+const container = builder.build();
+const lazy = container.resolve('F', 0, 1)();
 
 const data = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9].reduce((acc) => {
     acc.result.push(acc.lazy.value);

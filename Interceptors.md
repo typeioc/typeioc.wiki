@@ -19,9 +19,11 @@ Interceptor add-on is used to intercept calls to methods/getters/setters/fields 
 <details>
 
 ```typescript
-import * as typeioc from 'typeioc';
-import * as Addons from 'typeioc/addons';
-import Interceptors = Addons.Interceptors;
+import {
+    builder as createBuilder,
+    interceptor as createInterceptor,
+    callInfo
+} from 'typeioc';
 
 class CalcAdd {
     private _a: number;
@@ -48,14 +50,14 @@ class CalcAdd {
     }
 }
 
-const interceptor = Interceptors.create();
+const interceptor = createInterceptor();
 
 const calcAddIntercepted = interceptor
 .intercept(new CalcAdd(), [{
   method: 'a',
 
   // intercept 'a' getter
-  type: Interceptors.CallInfoType.Getter,
+  type: callInfo.getter,
 
   wrapper: (callInfo) => callInfo.get() + (callInfo.source as CalcAdd).b
 }, {
@@ -65,7 +67,7 @@ const calcAddIntercepted = interceptor
   wrapper: (callInfo) => callInfo.invoke()
 }]);
 
-const builder = typeioc.createBuilder();
+const builder = createBuilder();
 
 builder.register(CalcAdd)
 .as(() => calcAddIntercepted);
@@ -84,9 +86,11 @@ builder.register(CalcAdd)
 <details>
 
 ```javascript
-import * as typeioc from 'typeioc';
-import * as Addons from 'typeioc/addons';
-const Interceptors = Addons.Interceptors;
+import {
+    builder as createBuilder,
+    interceptor as createInterceptor,
+    callInfo,
+} from 'typeioc';
 
 class CalcAdd {
     get a() {
@@ -102,7 +106,7 @@ class CalcAdd {
     }
 
     set b(value) {
-        this._b = value;;
+        this._b = value;
     }
 
     add() {
@@ -110,14 +114,14 @@ class CalcAdd {
     }
 }
 
-const interceptor = Interceptors.create();
+const interceptor = createInterceptor();
 
 const calcAddIntercepted = interceptor
 .intercept(new CalcAdd(), [{
   method: 'a',
 
   // intercept 'a' getter
-  type: Interceptors.CallInfoType.Getter,
+  type: callInfo.getter,
 
   wrapper: (callInfo) => callInfo.get() + callInfo.source.b
 }, s{
@@ -126,7 +130,7 @@ const calcAddIntercepted = interceptor
   wrapper: (callInfo) => callInfo.invoke()
 }]);
 
-const builder = typeioc.createBuilder();
+const builder = typeioc.builder();
 
 builder.register(CalcAdd)
 .as(() => calcAddIntercepted);

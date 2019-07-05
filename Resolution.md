@@ -15,7 +15,7 @@ Having an instance of container, a service could be resolved in a several ways, 
 ```typescript
 import * as typeioc from 'typeioc';
 
-const builder = typeioc.createBuilder();
+const builder = typeioc.builder();
 builder.register('A')
 .as((c, value) => ({ a: value }));
 
@@ -48,7 +48,7 @@ const b1 = container.resolveWith<{b: string}>('B')
 ```javascript
 import * as typeioc from 'typeioc';
 
-const builder = typeioc.createBuilder();
+const builder = typeioc.builder();
 builder.register('A')
 .as((c, value) => ({ a: value }));
 
