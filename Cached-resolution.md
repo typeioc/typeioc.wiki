@@ -53,9 +53,9 @@ const c1 = container
     .cache()
     .exec();
 
-const a2 = <A>container.cache.a1;
-const b2 = <B>container.cache.b1;
-const c2 = container.cache.C;
+const a2 = <A>container.cache.instance.a1;
+const b2 = <B>container.cache.instance.b1;
+const c2 = container.cache.resolve<{name: string}>('C');
 ```
 
 [Run example](https://stackblitz.com/edit/examples-ts?embed=1&file=src/cached-resolution/index.ts)
@@ -104,9 +104,9 @@ const c1 = container
     .cache()
     .exec();
 
-const a2 = container.cache.a1;
-const b2 = container.cache.b1;
-const c2 = container.cache.C;
+const a2 = container.cache.instance.a1;
+const b2 = container.cache.instance.b1;
+const c2 = container.cache.resolve('C');
 ```
 
 [Run example](https://stackblitz.com/edit/examples-js?embed=1&file=src/cached-resolution/index.js)
