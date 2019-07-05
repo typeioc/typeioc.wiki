@@ -9,7 +9,7 @@ By using constructor level decorators, we instruct TypeIOC how component depende
 ```typescript
 import * as typeioc from 'typeioc';
 
-const decorator = typeioc.createDecorator();
+const decorator = typeioc.decorator();
 
 @decorator
 .provide('A')
